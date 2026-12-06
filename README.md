@@ -5,5 +5,7 @@
   - Watch: Open [The Web Developer Bootcamp 2026](https://www.udemy.com/course/the-web-developer-bootcamp/) → Section: HTML: The Essentials and finish the remaining lectures in that section.
 - Mini-Topic 1.3: Semantic HTML, Block vs. Inline & Entity Codes
   - Watch: Open [The Web Developer Bootcamp 2026](https://www.udemy.com/course/the-web-developer-bootcamp/) → Section: HTML: Next Steps & Semantics
+- Mini-Topic 1.4: HTML Tables
+  - Watch: Open [The Web Developer Bootcamp 2026](https://www.udemy.com/course/the-web-developer-bootcamp/) → Section: HTML: Forms & Tables
 
 **View my roadmap here**: 👉 [https://htmlpreview.github.io/](https://htmlpreview.github.io/?https://github.com/jfpmercado/sandbox-webdev-study/blob/main/roadmap.html)
