@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summit Registration</title>
+</head>
+
+<body>
+    <header>
+        <h1>Philippine Full-Stack &amp; AppSec Summit 2026</h1>
+        <nav>
+            <ul>
+                <li><a href="../roadmap.html">Roadmap</a></li>
+                <li><a href="../mini-topic-1-1/profile.html">Dev Profile</a></li>
+                <li><a href="../mini-topic-1-3/dev-notes.html">Dev Notes</a></li>
+                <li><a href="../mini-topic-1-4/curriculum-matrix.html">Curriculum Matrix</a></li>
+                <li><a href="#register-form">Register Form</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <!-- Section A: Summit Tracks & Format -->
+            <section>
+                <h2>Summit Tracks &amp; Format</h2>
+                <hr>
+                <ul>
+                    <li>Frontend &amp; UI Architecture
+                        <ul>
+                            <li>HTML Mastery</li>
+                            <li>CSS Mastery</li>
+                            <li>Bootstrap 5 </li>
+                        </ul>
+                    </li>
+                    <li>Backend &amp; AppSec Engineering
+                        <ul>
+                            <li>JavaScript Mastery</li>
+                            <li>SQL Injection Prevention</li>
+                            <li>PHP Laravel Integration</li>
+                        </ul>
+                    </li>
+                </ul>
+                <figure>
+                    <img src="https://free-images.com/sm/0236/code_website_html_web.jpg"
+                        alt="An image of HTML code focused on 'Sign up today!'">
+                    <figcaption>Sign up for <b>Philippine Full-Stack &amp; AppSec Summit 2026</b> today!</figcaption>
+                </figure>
+                <div>
+                    <p>
+                        <span>Early Bird Open</span> &mdash; Please fill up our <a href="#register-form">Registration
+                            Form</a> down below to register for our upcoming summit.<br>
+                        For more information about the summit schedule, please view our <a
+                            href="#summit-schedule">schedule</a>.
+                    </p>
+                </div>
+            </section>
+            <!-- Section B: Workshop Schedule Matrix -->
+            <section id="summit-schedule">
+                <h2>Workshop Schedule Matrix</h2>
+                <hr>
+                <table>
+                    <thead>
+                        <tr>
+                            <th rowspan="2">Track</th>
+                            <th colspan="2">Workshop Schedule</th>
+                            <th rowspan="2">Seat Cap</th>
+                        </tr>
+                        <tr>
+                            <th>Morning Session</th>
+                            <th>Afternoon Lab</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Frontend Track</td>
+                            <td>8&colon;00 AM &ndash; 11&colon;00 AM</td>
+                            <td>1&colon;00 AM &ndash; 4&colon;00 PM</td>
+                            <td>30</td>
+                        </tr>
+                        <tr>
+                            <td>Laravel Track</td>
+                            <td>6&colon;00 AM &ndash; 11&colon;00 AM</td>
+                            <td></td>
+                            <td>60</td>
+                        </tr>
+                        <tr>
+                            <td>AppSec Track</td>
+                            <td>9&colon;00 AM &ndash; 11&colon;00 AM</td>
+                            <td>1&colon;00 AM &ndash; 3&colon;00 PM</td>
+                            <td>10</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3"><b>Total Summit Capacity</b></td>
+                            <td>100</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+        </article>
+        <aside>
+            <h3>Security Engineering Note: Client vs. Server Validation</h3>
+            <p>
+                The <b>required</b>, <b>minlength</b>, <b>type="email"</b> improves the UX in the browser because it
+                lets the user know if thay have forgotten something or the data entries doesnt match on what the website
+                is asking for. <br>
+                Server-side validation is a must to ensure the security of the website since data of the database might
+                be comprimised if we built an unsecure web applications.
+            </p>
+        </aside>
+        <!-- Multi-Control Registration Form -->
+        <section id="register-form">
+            <h2>Attendee Registration</h2>
+            <form action="#submitted" method="get">
+                <fieldset>
+                    <legend>Attendee Credentials</legend>
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" name="full_name" placeholder="Juan Dela Cruz" required
+                        minlength="3" maxlength="50">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="juan@example.com" required>
+                    <label for="passcode">Portal Passcode:</label>
+                    <input type="password" id="passcode" name="passcode" required minlength="8" maxlength="24">
+                    <label for="portfolio">GitHub / Portfolio URL:</label>
+                    <input type="url" id="portfolio" name="portfolio_url" placeholder="https://github.com/username">
+                </fieldset>
+                <fieldset>
+                    <legend>Primary Summit Track</legend>
+                    <input type="radio" name="track" id="track-fe" value="frontend" required>
+                    <label for="track-fe">Frontend Track</label>
+                    <input type="radio" name="track" id="track-laravel" value="laravel">
+                    <label for="track-laravel">Laravel Track</label>
+                    <input type="radio" name="track" id="track-appsec" value="appsec">
+                    <label for="track-appsec">AppSec Track</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Role, Experience & Security Readiness</legend>
+                    <label for="role">Current Role</label>
+                    <select id="role" name="role" required>
+                        <option value="">-- Select Your Role --</option>
+                        <option value="student">Student</option>
+                        <option value="neteng">Network Engineer</option>
+                        <option value="backend">Backend Developer</option>
+                        <option value="fullstack">Full-Stack Developer</option>
+                    </select>
+                    <label for="years-exp">Years in IT / Coding</label>
+                    <input type="number" id="years-exp" name="years_exp" min="0" max="40" step="1" required>
+                    <label for="sec-level">Web Security Confidence</label>
+                    <input type="range" id="sec-level" name="sec_level" min="1" max="10" step="1" value="5">
+                </fieldset>
+                <fieldset>
+                    <legend>Optional CTF Lab &amp; Mandatory Agreement</legend>
+                    <label for="lab-ctf">Capture-The-Flag Lab</label>
+                    <input type="checkbox" id="lab-ctf" name="lab_ctf" value="yes">
+                    <label for="agree-coc">Code of Conduct Agreement</label>
+                    <input type="checkbox" id="agree-coc" name="agree_coc" value="accepted" required>
+                </fieldset>
+                <fieldset>
+                    <legend>Capstone App Pitch</legend>
+                    <label for="pitch">Project Summary:</label>
+                    <textarea id="pitch" name="project_pitch" rows="4" cols="45"
+                        placeholder="Briefly describe the full-stack app you want to build..." required minlength="20"
+                        maxlength="300"></textarea>
+                </fieldset>
+                <button type="submit">Register for Summit</button>
+                <button type="button">Check Seat Availability</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 John Francis Mercado &ndash; Phase 1 HTML5 Capstone</p>
+    </footer>
+</body>
+
+</html>
