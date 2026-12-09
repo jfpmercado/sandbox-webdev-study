@@ -1,0 +1,36 @@
+body {
+    background-color: whitesmoke;
+    color: darkslategray;
+}
+
+header {
+    background-color: midnightblue;
+}
+
+h1 {
+    color: ivory;
+}
+
+a {
+    color: gold;
+}
+
+h2 {
+    background-color: lightsteelblue;
+    color: midnightblue;
+}
+
+span {
+    background-color: palegreen;
+    color: darkslategray;
+}
+
+button {
+    background-color: indigo;
+    color: white;
+}
+
+footer {
+    background-color: gainsboro;
+    color: darkslategray;
+}

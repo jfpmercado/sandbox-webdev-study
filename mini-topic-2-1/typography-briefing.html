@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typography Briefing</title>
+    <link rel="stylesheet" href="styles/briefing.css">
+</head>
+
+<body>
+    <header>
+        <h1>OWASP &amp; Infrastructure Security Briefing</h1>
+        <nav>
+            <ul>
+                <li><a href="../roadmap.html">Roadmap</a></li>
+                <li><a href="../mini-topic-1-1/profile.html">Dev Profile</a></li>
+                <li><a href="../mini-topic-1-3/dev-notes.html">Dev Notes</a></li>
+                <li><a href="../mini-topic-1-4/curriculum-matrix.html">Curriculum Matrix</a></li>
+                <li><a href="../mini-topic-1-5/summit-registration.html">Summit Registration</a></li>
+                <li><a href="../mini-topic-2-1/status-board.html">Status Board</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <!-- Section 1 — Executive Threat Summary -->
+            <section>
+                <h2>Injection &amp; Unvalidated Input Risks</h2>
+                <p>
+                    HTML5 validation helps users catch mistakes quickly, but it runs in a browser the user controls and
+                    can be bypassed or skipped entirely. Treat every submitted value as untrusted: validate it again on
+                    the server for the expected type, format, length, and allowed values, and reject anything that
+                    fails. Use appropriate output encoding when displaying data; in PHP,
+                    <span>htmlspecialchars()</span> helps encode text for HTML contexts, but it is not a
+                    substitute for validation or a universal sanitizer. These separate safeguards reduce the risk of
+                    malformed input and cross-site scripting.
+                </p>
+                <p>
+                    For database operations, use parameterized queries such as <span>PDO</span> prepared statements—so
+                    user input is handled as data rather than being interpreted as part of a SQL command; this is a key
+                    defense against <span>SQLi</span>. Server-side validation is still important, but it does not
+                    replace parameterization, and attempting to remove “suspicious” characters is not a reliable
+                    substitute. Also protect state-changing requests against <span>CSRF</span> with an appropriate CSRF
+                    defense, since form validation and SQL protections do not prevent forged requests.
+                    Together, these controls address different risks rather than relying on browser checks alone.
+                </p>
+            </section>
+            <!-- Section 2 — Deprecated vs. Active Security Practices -->
+            <section>
+                <h2>Cryptographic &amp; Transport Advisories</h2>
+                <h3>Protocol &amp; Hashing Standards</h3>
+                <ul>
+                    <li>Using <del>unsalted MD5 hashes</del> for passwords is outdated; use a password-hashing algorithm
+                        designed to be slow, such as Argon2id, with a unique salt for each password.</li>
+                    <li>Transmitting login credentials over <del>plaintext HTTP</del> is unsafe; serve login pages and
+                        submit credentials over HTTPS with TLS.</li>
+                    <li>Allowing TLS 1.0 or TLS 1.1 is outdated; disable them and configure TLS 1.3, with TLS 1.2
+                        available if compatibility requires it.</li>
+                </ul>
+            </section>
+            <!-- Section 3 — Pre-Deployment Verification Checklist -->
+            <section>
+                <h2>Pre-Deployment Audit Steps</h2>
+                <ol>
+                    <li>Verify server-side validation, authentication, authorization, and CSRF protections with
+                        representative tests; confirm users can access only the resources they're permitted to use.</li>
+                    <li>Review dependencies and production configuration for known vulnerabilities, exposed secrets,
+                        debug settings, and overly permissive access.</li>
+                    <li>Check HTTPS/TLS and security headers, confirm errors don't expose sensitive details, and test
+                        that backups and recovery procedures work.</li>
+                </ol>
+                <p>Learn more: <a href="https://owasp.org/www-project-top-ten/">OWASP Top 10 project</a></p>
+            </section>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2026 John Francis Mercado</p>
+    </footer>
+</body>
+
+</html>

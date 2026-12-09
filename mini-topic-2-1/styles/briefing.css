@@ -1,0 +1,70 @@
+body {
+    background-color: #f4f6f9;
+    color: rgb(24, 34, 48);
+    font-family: "Inter", Verdana, Arial, sans-serif;
+}
+
+header {
+    background-color: #0f172a;
+}
+
+h1 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+a {
+    background-color: #e0f2fe;
+    /* added for the pill effect */
+    border-radius: 5px;
+    line-height: 1.50;
+    padding-left: 5px;
+    padding-right: 5px;
+    /* end of pill effect  */
+    color: #0369a1;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+h2 {
+    background-color: rgb(226, 232, 240);
+    color: #0f172a;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+h3 {
+    color: #1e3a8a;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+span {
+    font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+    font-size: 14px;
+    font-weight: 700;
+    background-color: #fef3c7;
+    color: #78350f;
+}
+
+del {
+    text-decoration: line-through;
+    color: #b91c1c;
+}
+
+footer {
+    background-color: #ddd;
+    color: #222;
+    font-size: 14px;
+    text-align: center;
+}
