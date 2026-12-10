@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOC Threat Feed &amp; Triage Console</title>
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/triage.css">
+</head>
+
+<body>
+    <header>
+        <h1>SOC Threat Feed &amp; Firewall Triage Console</h1>
+        <nav>
+            <ul>
+                <li><a href="../roadmap.html">Roadmap</a></li>
+                <li><a href="../mini-topic-2-1/status-board.html">Status Board</a></li>
+                <li><a href="../mini-topic-2-1/typography-briefing.html">Typography Briefing</a></li>
+                <li><a href="#quick-audit">Quick Audit</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Section 1 — Live Incident Feed -->
+        <section>
+            <article class="incident-card">
+                <h2>SQLi Probe on /login <span class="badge">CRITICAL</span></h2>
+                <button>Acknowledge Alert</button><button>Inspect Packet</button>
+                <p>The edge monitor recorded repeated malformed login requests and flagged them for SQL injection
+                    indicators. Requests were blocked, and no successful authentication or database change is indicated
+                    in this sample telemetry.</p>
+                <p>Reference: <a href="https://community.owasp.org/attacks/SQL_Injection">OWASP SQL Injection</a></p>
+            </article>
+            <article class="incident-card">
+                <h2>Unauthenticated Redis Port 6379 <span class="badge">HIGH</span></h2>
+                <button>Acknowledge Alert</button><button>Inspect Packet</button>
+                <p>An external exposure check detected that the Redis service may be reachable from outside its intended
+                    network boundary. Treat this as a configuration alert; verify access restrictions and authentication
+                    through authorized administrative checks.</p>
+                <p>Reference: <a
+                        href="https://cheatsheetseries.owasp.org/cheatsheets/Database_Security_Cheat_Sheet.html">OWASP
+                        Database Security Cheat Sheet</a></p>
+            </article>
+            <article class="incident-card">
+                <h2>Expired TLS 1.1 Handshake <span class="badge">MEDIUM</span></h2>
+                <button>Acknowledge Alert</button><button>Inspect Packet</button>
+                <p>The monitoring system observed a failed TLS handshake involving an expired certificate and a legacy
+                    protocol negotiation. Review certificate renewal and server TLS settings, then confirm legitimate
+                    clients can connect securely.</p>
+                <p>Reference: <a
+                        href="https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html">OWASP
+                        Transport Layer Security Cheat Sheet</a></p>
+            </article>
+            <article class="incident-card">
+                <h2>Suspicious SSH Brute-Force <span class="badge">HIGH</span></h2>
+                <button>Acknowledge Alert</button><button>Inspect Packet</button>
+                <p>Authentication monitoring flagged an unusual burst of failed SSH sign-in attempts from an unfamiliar
+                    source. Check the host's authentication logs for related activity and confirm that access controls
+                    and rate limits are in place.</p>
+                <p>Reference: <a href="https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html">OWASP
+                        Logging Cheat Sheet</a></p>
+            </article>
+            <aside class="incident-card">
+                <h3>Scheduled Sensor Maintenance</h3>
+                <p>
+                    Scheduled sensor maintenance is planned for December 10, 2026. Telemetry may be delayed during this
+                    window; alert monitoring will resume automatically when maintenance is complete.
+                </p>
+            </aside>
+        </section>
+        <!-- Section 2 — Quick Triage & Escalation Form -->
+        <section id="quick-audit">
+            <h2>Quick Incident Escalation</h2>
+            <form action="#triaged" method="get">
+                <label for="analyst-id">Analyst ID: </label>
+                <input type="text" id="analyst-id" name="analyst_id" placeholder="jfpmercado" required><br>
+
+                <label for="soc-token">SOC Token</label>
+                <input type="password" id="soc-token" name="soc_token" placeholder="Enter session token" required><br>
+
+                <input type="checkbox" id="isolate-vlan" name="isolate_vlan"><label for="isolate-vlan">Isolate Affected
+                    VLAN</label><br>
+                <input type="checkbox" id="notify-appsec" name="notify_appsec"><label for="notify-appsec">Notify Tier-3
+                    AppSec</label><br>
+                <button id="escalate-btn" type="submit">Lock &amp; Escalate Incident</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <nav>
+            <ul>
+                <li><a href="../roadmap.html">Roadmap</a></li>
+                <li><a href="../mini-topic-1-1/profile.html">Dev Profile</a></li>
+                <li><a href="../mini-topic-1-3/dev-notes.html">Dev Notes</a></li>
+                <li><a href="../mini-topic-1-4/curriculum-matrix.html">Curriculum Matrix</a></li>
+                <li><a href="../mini-topic-1-5/summit-registration.html">Summit Registration</a></li>
+            </ul>
+        </nav>
+        <a href="https://owasp.org/www-project-top-ten/">OWASP Top 10 Reference</a>
+        <p>&copy; John Francis Mercado 2026</p>
+    </footer>
+</body>
+
+</html>

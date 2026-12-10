@@ -1,0 +1,55 @@
+body {
+    background-color: #f8fafc;
+    color: rgb(15, 23, 42);
+    font-family: sans-serif;
+}
+
+::selection {
+    background-color: #fef08a;
+    color: #0f172a;
+}
+
+h1,
+h2 {
+    font-family: serif;
+    color: #991b1b;
+}
+
+header {
+    background-color: #0f172a;
+}
+
+header h1 {
+    color: #ffffff;
+}
+
+header a {
+    color: #7dd3fc;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+main a {
+    color: #0369a1;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+footer a {
+    color: #334155;
+    text-decoration: none;
+}
+
+footer>a {
+    color: #b45309;
+    font-weight: 700;
+}
+
+form {
+    color: #1e3a8a;
+}
+
+input,
+button {
+    color: inherit;
+}

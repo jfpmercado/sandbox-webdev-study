@@ -1,0 +1,72 @@
+h2 {
+    color: #0f172a;
+    font-size: 20px;
+}
+
+.incident-card {
+    background-color: #fef3c7;
+    color: #78350f;
+}
+
+article.incident-card {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+article.incident-card:nth-of-type(2n) {
+    background-color: #e2e8f0;
+}
+
+h2+button {
+    background-color: #0284c7;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+input[type="password"] {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+a[href*="owasp"] {
+    color: #9a3412;
+    text-decoration: underline;
+}
+
+article.incident-card p::first-letter {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1d4ed8;
+}
+
+article.incident-card p::first-line {
+    font-weight: 700;
+}
+
+.incident-card button:hover {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+button:hover {
+    background-color: #15803d;
+    letter-spacing: 1px;
+}
+
+.incident-card button:active {
+    background-color: #0f172a;
+}
+
+input[type="checkbox"]:checked {
+    outline: 2px solid #b91c1c;
+}
+
+#escalate-btn {
+    background-color: #991b1b;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+#escalate-btn:hover {
+    background-color: #7f1d1d;
+}
