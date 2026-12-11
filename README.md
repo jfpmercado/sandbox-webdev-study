@@ -13,7 +13,10 @@
 ## Phase 2
 - Mini-Topic 2.1: CSS Basics, Colors & Typography
   - Watch: Open [The Web Developer Bootcamp 2026](https://www.udemy.com/course/the-web-developer-bootcamp/) → Section: CSS: The Very Basics
-Mini-Topic 2.2: CSS Selectors, Combinators, Pseudo-Selectors, Cascade & Specificity
+- Mini-Topic 2.2: CSS Selectors, Combinators, Pseudo-Selectors, Cascade & Specificity
   - Watch: Open [The Web Developer Bootcamp 2026](https://www.udemy.com/course/the-web-developer-bootcamp/) → Section: The World of CSS Selectors
+- Mini-Topic 2.3: The CSS Box Model, Display Flow & Relative Units
+  - Watch: Open [The Web Developer Bootcamp 2026](https://www.udemy.com/course/the-web-developer-bootcamp/) → Section: The CSS Box Model
+
 
 **View my roadmap here**: 👉 [https://htmlpreview.github.io/](https://htmlpreview.github.io/?https://github.com/jfpmercado/sandbox-webdev-study/blob/main/roadmap.html)

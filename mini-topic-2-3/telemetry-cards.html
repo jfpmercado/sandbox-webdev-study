@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero-Trust Node Telemetry &amp; Component Grid</title>
+    <link rel="stylesheet" href="styles/box-layout.css">
+</head>
+
+<body>
+    <header>
+        <h1>Zero-Trust Network Telemetry Grid</h1>
+        <p>Edge Firewall, WAF &amp; API Cluster Health</p>
+        <nav>
+            <ul>
+                <li><a href="../roadmap.html">Roadmap</a></li>
+                <li><a href="../mini-topic-2-1/status-board.html">Status Board</a></li>
+                <li><a href="../mini-topic-2-1/typography-briefing.html">Typography Briefing</a></li>
+                <li><a href="../mini-topic-2-2/soc-triage.html">SOC Triage</a></li>
+                <li><a href="#unit-lab">Unit Lab</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Section 1 — Box-Sizing Comparison Deck -->
+        <section class="deck">
+            <h2>Gateway Node Cards: content-box vs. border-box</h2>
+            <article class="node-card legacy-box">
+                <div class="node-avatar">MNL</div>
+                <h3>Manila Edge WAF</h3>
+                <p>Telemetry: Requests inspected: 1,284/min; blocked: 17. <span class="inline-tag">TLS 1.3</span></p>
+                <button class="btn" type="button">Inspect Node</button>
+            </article>
+            <article class="node-card">
+                <div class="node-avatar">SGP</div>
+                <h3>Singapore API Gateway</h3>
+                <p>Telemetry: Service-to-service traffic is reporting normally, with no authentication errors in the
+                    latest sample. <span class="inline-tag">mTLS</span></p>
+                <button class="btn" type="button">Inspect Node</button>
+            </article>
+            <article class="node-card">
+                <div class="node-avatar">TYO</div>
+                <h3>Tokyo Auth Cluster</h3>
+                <p>Telemetry: Authentication services are responding within the expected range, and certificate checks
+                    are passing in this sample. <span class="inline-tag">TLS 1.3</span></p>
+                <button class="btn" type="button">Inspect Node</button>
+            </article>
+            <div class="maintenance-banner hidden-alert">
+                <p>Scheduled Kernel Patch Window: Sunday 02:00 UTC</p>
+            </div>
+        </section>
+        <!-- Section 2 — Relative Units & Nested Hierarchy Lab -->
+        <section id="unit-lab" class="unit-lab">
+            <h2>Scalable Typography &amp; Component Sizing Lab</h2>
+            <div class="button-showcase">
+                <h3>Proportional Component Scaling</h3>
+                <button class="btn" type="button">Standard Action (1rem)</button>
+                <button class="btn btn-large" type="button">Primary Escalation (1.35rem)</button>
+                <button class="btn btn-compact" type="button">Quick Ping (0.85rem)</button>
+            </div>
+            <div class="nest-comparison">
+                <div class="list-panel em-nest">
+                    <h3>em Nesting (Compounds)</h3>
+                    <ul>
+                        <li>APAC Region
+                            <ul>
+                                <li>Manila Zone
+                                    <ul>
+                                        <li>Pod ingress-01</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="list-panel rem-nest">
+                    <h3>rem Nesting (Stable)</h3>
+                    <ul>
+                        <li>APAC Region
+                            <ul>
+                                <li>Manila Zone
+                                    <ul>
+                                        <li>Pod ingress-01</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; John Francis Mercado 2026</p>
+    </footer>
+</body>
+
+</html>
